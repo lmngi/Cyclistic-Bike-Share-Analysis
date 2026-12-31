@@ -1,0 +1,11 @@
+*.csv
+*.zip
+*.bak
+*.mdf
+*.ldf
+*.pbix
+*.pbit
+raw/
+.env
+.DS_Store
+Thumbs.db
